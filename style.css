@@ -1,0 +1,45 @@
+html, body {
+  margin: 10;
+  padding: 0;
+}
+
+.video-container {
+ text-align: center;
+}
+
+.video-container a{
+  text-decoration: none;
+  display: inline-block;
+  font-size: 20px;
+  padding: 10px 20px;
+  background-color: rgb(253, 253, 253);
+  color: black;
+  border-radius: 20px;
+  border-radius: 20px;
+  margin-top: 500px
+}
+
+.background-video {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index:-1;
+  
+}
+
+.full h1{
+  position:absolute;
+  top: 50%;
+}
+.sketch{
+  display: flex;
+  position: relative;
+  top: 600px;
+  bottom:600px;
+  left: 76px;
+  z-index: 10;
+}
+
+canvas {
+  display: block;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5.sound@0.4.2/dist/p5.sound.min.js"></script>
+    
+    
+    
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <meta charset="utf-8" />
+
+  </head>
+  <body>
+    
+    </div>
+
+    <div class="video">
+        <video autoplay loop muted playsinline>
+            <source src="ent.mp4" type= "video/mp4">
+            <source src="ent.webm" type= "video/webm">
+        </video>
+        <div class="center">
+        <a href="about.html">
+        <button style="border-radius: 20px;" type="button">ENTER</button>
+        </a>
+    </div>
+
+    <div class="sketch">
+      <script src="sketch.js"></script>  
+    </div>
+    
+  </body>
+</html>
