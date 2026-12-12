@@ -19,12 +19,22 @@ html, body {
   margin-top: 500px
 }
 
+.enterB{
+  position:absolute;
+  display: inline-block;
+  z-index: 10;
+}
+
+
 .background-video {
-  position: absolute;
+  position: relative;
+  width: 150%;
   right: 0;
+  left: 0;
   bottom: 0;
+  display: block;
+  margin: 0 auto;
   z-index:-1;
-  
 }
 
 .full h1{
@@ -42,4 +52,15 @@ html, body {
 
 canvas {
   display: block;
+}
+
+.Anilist{
+  
+}
+
+.video1{
+  position: absolute;
+  right: 100;
+  bottom: 1000;
+  z-index:-1;
 }

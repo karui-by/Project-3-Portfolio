@@ -1,0 +1,63 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+  min-height: 100vh;
+  position: fixed ;
+  top: 400px;
+  bottom: 400px;
+}
+
+.video-container{
+  display: flex;
+  position: fixed;
+  top: 10px;
+  bottom:10px;
+  left: 0px;
+  right: 0px;
+  z-index: 100;
+  
+}
+
+.video-container video{
+  display: flex;
+  position: relative;
+  background-color: black;
+  top: 10px;
+  bottom:10px;
+  left: 0;
+  right: 0;
+  width: 150%;
+  height: 150%;
+  z-index: 100;
+}
+
+.buttonl{
+  position: relative;
+  top: 100px;
+  bottom:100%;
+  left: 100%;
+  z-index: 100;
+}
+
+.sketch{
+  display: flex;
+  position: relative;
+  top: 600px;
+  bottom:600px;
+  left: 76px;
+  z-index: 10;
+}
+
+canvas {
+  display: block;
+}
+--------------------------------
+
+
