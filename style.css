@@ -3,13 +3,68 @@ html, body {
   padding: 0;
   border-top: none;
   border-bottom: none;
+  aspect-ratio: 3/4;
+}
+
+.enterpage{
+  position: relative;
+  overflow-y: hidden;
+
 }
 
 .video-container {
+ position: relative; 
  text-align: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ 
+ }
+
+.enterB{
+  position: relative;
+  text-decoration: none;
+  font-size: 40px;
+  padding: 10px 20px;
+  background-color: rgb(253, 253, 253);
+  color: black;
+  border-radius: 20px;
+  border-radius: 20px;
+  margin-top: 500px;}
+
+.background-video {
+  
+  object-fit: cover;
+  display: block;
+  position: fixed;
+  width: 140%;
+  z-index:-1;
+}
+.full h1{
+  position:relative;
+  top: 50%;
+}
+.sketch{
+  display: flex;
+  position: relative;
+  top: 600px;
+  bottom:600px;
+  left: 76px;
+  z-index: 10;
+}
+canvas {
+  display: block;
+}
+.Anilist{
+}
+.video1{
+  position: absolute;
+  right: 100;
+  bottom: 1000;
+  z-index:-1;
 }
 
-.video-container a{
+/*.video-container a{
   text-decoration: none;
   display: inline-block;
   font-size: 20px;
@@ -18,17 +73,14 @@ html, body {
   color: black;
   border-radius: 20px;
   border-radius: 20px;
-  margin-top: 500px
-}
-
-.enterB{
-  position:absolute;
+  margin-top: 500px;
+  object-fit: cover;}*/
+/*.enterB{
+  position:relative;
   display: inline-block;
-  z-index: 10;
-}
-
-
-.background-video {
+  z-index: 10;}*/
+/*.background-video {
+  object-fit: cover;
   border-top: none;
   border-bottom: none;
   position: relative;
@@ -41,48 +93,36 @@ html, body {
   display: block;
   margin: 0 auto;
   z-index:-1;
-}
+}*/
 
-.full h1{
-  position:absolute;
-  top: 50%;
-}
-.sketch{
-  display: flex;
-  position: relative;
-  top: 600px;
-  bottom:600px;
-  left: 76px;
-  z-index: 10;
-}
-
-canvas {
-  display: block;
-}
-
-.Anilist{
-  
-}
-
-.video1{
-  position: absolute;
-  right: 100;
-  bottom: 1000;
-  z-index:-1;
-}
 
 html, body {
+  
+  position: relative;
   margin: 0;
   padding: 0;
 }
+
+
+.body1{
+  position: relative;
+  margin: 20;
+  padding: -2;
+  overflow-x: hidden;
+  background-image: url("assets/bCompressed_Depths.jpg");
+  background-repeat:no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: 100%;
+  background-color:black;
+}
 .ddp{
   position:absolute;
-  top: 0px;
+  top: -30px;
   bottom: 0px;
 }
 
 .background1{
-  background-image: url("assets/bCompressed_Depths.jpg")
 }
 
 h1{
@@ -108,11 +148,13 @@ h1{
   left:100px;}
 .tag_1 {
   position: relative;
+  color: white;
   top:50px;
   left: 100px;
   width: 490%;
-  font-size: 15px;
+  font-size: 25px;
   left: 100px;}
+
 
 
 
