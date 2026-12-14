@@ -254,15 +254,28 @@ html, body {
 
   */
 
-.3dbody{
+.dbody {
   position: relative;
   margin: 20;
   padding: -2;
   overflow-x: hidden;
-  background-image: url("assets/Compressed_Depths.jpg");
+  background-image: url("assets/compressed_thelongarch.jpg");
   background-repeat:no-repeat;
   background-position: center center;
   background-attachment: fixed;
   background-size: 100%;
   background-color:black;}
   
+  /*
+
+  Animation
+
+  */
+
+  .WOE{
+position: relative;
+left:100px;
+top:60px;
+width:80%;
+
+  }
