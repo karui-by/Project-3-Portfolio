@@ -2,16 +2,10 @@
 
 
 function setup() {
-  let Canvas = createCanvas(800, 800);
+  Canvas = createCanvas(600, 600);
   Canvas.parent("tab");
- trns = 190
-  trn = 200
-  
-  
-}
-
-let 
-
+  trns = 190
+  trn = 200 }
 function draw() {
 
   background(220);

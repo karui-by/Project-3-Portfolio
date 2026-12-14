@@ -118,6 +118,20 @@ padding-left:10px;
 padding-right:10px;
 }
 
+.Ref{
+   position: relative;
+  text-decoration: none;
+  font-size: 45px;
+  width: 30%;
+  left: 50px;
+  padding: 10px 30px;
+  background-color: rgb(50, 50, 50);
+  color: rgb(151, 151, 151);
+  border-radius: 20px;
+  margin-top: 100px;}
+
+
+
 .same1:hover{
   background-color: aqua;
 }
@@ -229,16 +243,16 @@ html, body {
   left:100px;}
 
 #tab{
-  resize: horizontal;
-  display: block;
-  overflow: auto;
-  position: absolute;
-  top: 200px;
-  width: 100%;
-  height: 1000%;
-  right: 10px;
-  left:100px; 
-}
+  
+  
+  position: relative;
+  
+  overflow: hidden;
+  left: 500px;
+
+  margin-top: 0px;
+  margin-right: 0px;}
+  
 
 .tag_1 {
   position: relative;
@@ -289,6 +303,30 @@ html, body {
   background-size: 100%;
   background-color:black;}
   
+
+.ddbody {
+  position: relative;
+  margin: 20;
+  padding: -2;
+  overflow-x: hidden;
+  background-image: url(assets/compressed_Egyptiangods.jpg);
+  background-repeat:no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: 100%;
+  background-color:black;}
+
+  .dddbody {
+  position: relative;
+  margin: 20;
+  padding: -2;
+  overflow-x: hidden;
+  background-image: url(assets/compressed_baffirepng2.png);
+  background-repeat:no-repeat;
+  background-position: center center;
+  background-attachment: fixed;
+  background-size: 100%;
+  background-color:black;}
   /*
 
   Animation
