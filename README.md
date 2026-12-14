@@ -1,3 +1,5 @@
+Artist Statement
+
 I have decided to make a portfolio for my final project. For a while now, I've been worried about internships and future jobs. 
 I've always meant to make a portfolio eventually but never found a good time to work on it. 
 I thought this project was a good time to work on a goal I've kinda had for a while. 
